@@ -61,6 +61,7 @@ obj/
 
 *.code-workspace
 
+.env
 sdkconfig
 sdkconfig.old
 

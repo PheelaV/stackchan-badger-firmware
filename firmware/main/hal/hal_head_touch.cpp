@@ -18,7 +18,7 @@ enum class TouchState { IDLE, TOUCHED, SWIPING };
 // 配置参数
 struct TouchConfig {
     uint8_t touch_threshold = 1;
-    int16_t swipe_threshold = 40;  // 使用百分比，范围-100到100
+    int16_t swipe_threshold = 70;  // 使用百分比，范围-100到100
 };
 
 // 触摸数据

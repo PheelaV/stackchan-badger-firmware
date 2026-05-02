@@ -1,5 +1,24 @@
 menu "Xiaozhi Assistant"
 
+menu "Gooseberry Agent Monitor"
+
+config GOOSEBERRY_BRIDGE_URL
+    string "Gooseberry bridge WebSocket URL"
+    default "ws://127.0.0.1:8765/gooseberry"
+    help
+        Local WebSocket URL for the Gooseberry bridge.
+        For a physical StackChan, use the LAN IP of the bridge host,
+        for example ws://192.168.1.50:8765/gooseberry.
+
+config GOOSEBERRY_BRIDGE_TOKEN
+    string "Gooseberry bridge token"
+    default ""
+    help
+        Optional shared token for the local bridge. When set, the firmware
+        sends it as a Bearer token and as the token query parameter.
+
+endmenu
+
 config OTA_URL
     string "Default OTA URL"
     default "https://api.tenclass.net/xiaozhi/ota/"
